@@ -1,0 +1,12 @@
+.DS_Store
+node_modules
+.config.
+.sessions.json
+.backup
+.flows.json.backup
+flows.json.bak
+.bak-
+.flows_cred.json
+flows_cred.json
+.env
+.log

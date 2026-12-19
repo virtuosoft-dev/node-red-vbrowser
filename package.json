@@ -1,0 +1,23 @@
+{
+    "name": "node-red-vbrowser",
+    "version": "1.0.0",
+    "description": "A virtual browser for automation in Node-RED.",
+    "author": "Stephen J Carnam <steve@virtuosoft.net>",
+    "license": "MIT",
+    "keywords": ["node-red","browser","automation","playwright","chromium","selenium","scraping","testing"],
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/virtuosoft-dev/node-red-vbrowser.git"
+    },
+    "dependencies": {
+        "@mozilla/readability": "^0.6.0",
+        "linkedom": "^0.18.15",
+        "playwright": "1.65.1"
+    },
+    "node-red": {
+      "nodes": {
+        "vbrowser": "vbrowser/vbrowser.js"
+      }
+    }
+  }
+  
