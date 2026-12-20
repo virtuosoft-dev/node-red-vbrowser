@@ -2295,12 +2295,12 @@ async function vbRtProcess(r, node, msg, actions, skipNav, idleMs, delayMs) {
         if (msg.payload === originalPayload) {
             msg.payload = await r.page.content();
         }
-        msg.nbrowser = msg.nbrowser || {};
-        msg.nbrowser.url = r.page.url();
-        msg.nbrowser.title = await r.page.title().catch(function () { return ''; });
-        msg.nbrowser.status = (r.lastStatus !== undefined ? r.lastStatus : null);
+        msg.vbrowser = msg.vbrowser || {};
+        msg.vbrowser.url = r.page.url();
+        msg.vbrowser.title = await r.page.title().catch(function () { return ''; });
+        msg.vbrowser.status = (r.lastStatus !== undefined ? r.lastStatus : null);
         msg.browserID = r.key;
-        node.status({ fill: 'green', shape: 'dot', text: (msg.nbrowser.title || 'done') + ' (' + String(msg.payload).length + ' chars)' });
+        node.status({ fill: 'green', shape: 'dot', text: (msg.vbrowser.title || 'done') + ' (' + String(msg.payload).length + ' chars)' });
     } finally {
         r.cur = null;
         r.pending = [];

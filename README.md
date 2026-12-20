@@ -1,7 +1,7 @@
 # node-red-vbrowser
 A virtual web browser (a.k.a. "headless browser") for automation in Node-RED.
 
-The **vbrowser** node provides a full browser appearing as a node in your palette. Send an http(s) URL in `msg.payload` and the node loads the page; the page HTML source is output in `msg.payload` with `msg.nbrowser.url`, `msg.nbrowser.title` and `msg.nbrowser.status` filled in, along with `msg.browserID` naming the browser instance used.
+The **vbrowser** node provides a full browser appearing as a node in your palette. Send an http(s) URL in `msg.payload` and the node loads the page; the page HTML source is output in `msg.payload` with `msg.vbrowser.url`, `msg.vbrowser.title` and `msg.vbrowser.status` filled in, along with `msg.browserID` naming the browser instance used.
 
 The node's edit panel provides the ability to easily navigate and automate most web browser operations as well as display a live interactive preview for easy debugging. A later **vbrowser** node that receives a message with a non-empty `msg.browserID` attaches to that existing browser and its page instead of starting its own, so you can spread a session across several nodes in your flow. When used with the **[node-red-contrib-string](https://github.com/steveorevo/node-red-contrib-string)** node and the **switch** node, vbrowser enables an unprecedented level of versatility and functionality to the already powerful Node-RED set of capabilities.
 
