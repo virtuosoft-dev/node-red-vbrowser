@@ -1,5 +1,5 @@
 {
-    "name": "node-red-{{node_name}}",
+    "name": "@virtuosoft/node-red-{{node_name}}",
     "version": "{{node_version}}",
     "description": "{{{node_description}}}",
     "author": "{{author_name}} <{{author_email}}>",
@@ -19,6 +19,9 @@
     "files": [
         "{{node_name}}/"
     ],
+    "publishConfig": {
+        "access": "public"
+    },
     "dependencies": {
         "@mozilla/readability": "^0.6.0",
         "linkedom": "^0.18.15",
