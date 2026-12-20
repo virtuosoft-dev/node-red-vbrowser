@@ -5,19 +5,28 @@
     "author": "{{author_name}} <{{author_email}}>",
     "license": "MIT",
     "keywords": [{{{keywords}}}],
-    "repository": {
-      "type": "git",
-      "url": "https://github.com/{{github_handle}}/node-red-{{node_name}}.git"
+    "homepage": "https://github.com/{{github_handle}}/node-red-{{node_name}}#readme",
+    "bugs": {
+        "url": "https://github.com/{{github_handle}}/node-red-{{node_name}}/issues"
     },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/{{github_handle}}/node-red-{{node_name}}.git"
+    },
+    "engines": {
+        "node": ">=20"
+    },
+    "files": [
+        "{{node_name}}/"
+    ],
     "dependencies": {
         "@mozilla/readability": "^0.6.0",
         "linkedom": "^0.18.15",
-        "playwright": "1.65.1"
+        "playwright": "1.66.1"
     },
     "node-red": {
-      "nodes": {
-        "{{node_name}}": "{{node_name}}/{{node_name}}.js"
-      }
+        "nodes": {
+            "{{node_name}}": "{{node_name}}/{{node_name}}.js"
+        }
     }
-  }
-  
+}
