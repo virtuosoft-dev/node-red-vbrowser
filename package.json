@@ -1,5 +1,5 @@
 {
-    "name": "node-red-vbrowser",
+    "name": "@virtuosoft/node-red-vbrowser",
     "version": "1.0.0",
     "description": "A virtual browser for automation in Node-RED.",
     "author": "Stephen J Carnam <steve@virtuosoft.net>",
